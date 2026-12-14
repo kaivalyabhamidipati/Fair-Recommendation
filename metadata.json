@@ -1,0 +1,6 @@
+{
+  "name": "Fair Recommend",
+  "description": "Fairness-aware collaborative filtering marketplace demonstrating personalized product recommendations with provider and consumer fairness re-ranking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
